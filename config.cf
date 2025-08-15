@@ -1,0 +1,26 @@
+//************************************************************************
+//****************** Simulation Parameters (modifiable) ******************
+//************************************************************************
+// Set the memory size in bytes
+// Specify the path to the assembled program file
++define+memSize=1024 // memory size in bytes
++define+programFilePath="data/isort32.hex" // assembled program file path
+
+// Reporting: After execution, a portion of memory is saved to a file.
+// Configure output file path and memory region to report
++define+outFilePath="data/finalDataMem.hex" // output file path
++define+startAddress='h80 // word-aligned address of the first line of the image
++define+outputLines=96 // number of words to output
+
+
+//************************************************************************
+//******************** Module List (do not modify!) **********************
+//************************************************************************
+testbench.v
+src/ALU.v
+src/RegFile.v
+src/Mem.v
+src/controller.v
+src/datapath.v
+src/mips.v
+src/multi_cycle_mips.v
